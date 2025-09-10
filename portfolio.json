@@ -1,0 +1,7 @@
+{
+  "title": "Gestion des Élèves",
+  "description": "Application de gestion des élèves permettant d'ajouter, modifier et supprimer des informations sur les étudiants, de gérer les classes, et de consulter les listes d'élèves via une interface graphique intuitive développée avec JavaFX et SceneBuilder. Les données sont stockées et gérées dans une base MySQL.",
+  "technologies": ["Java", "JavaFX", "SceneBuilder", "MySQL"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/IR6qUKLaj80",
+  "liveUrl": "https://www.monsite.com/student-management-demo"
+}
